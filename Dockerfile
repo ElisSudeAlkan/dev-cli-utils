@@ -1,6 +1,6 @@
 FROM python:3.11-slim
 
-ARG REPO_URL="https://github.com/OWNER/REPO.git"
+ARG REPO_URL="https://github.com/ElisSudeAlkan/dev-cli-utils.git"
 ARG REPO_REF="main"
 
 WORKDIR /app
